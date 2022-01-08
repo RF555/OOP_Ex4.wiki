@@ -1,3 +1,3 @@
 Glimpse at the game </br>
 
-![GUI](https://user-images.githubusercontent.com/92520981/148656038-2a4c3401-5eab-4f0d-8cdd-070f9b909ae3.png)</br>
+![GUI](https://user-images.githubusercontent.com/76430709/148659372-9bbb97e1-31cb-40f0-8148-a1e75abdf52e.jpg)</br>
