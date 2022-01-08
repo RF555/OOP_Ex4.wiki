@@ -1,4 +1,4 @@
-## How to run:
+How to run:
 * Clone the repository from this github 
 * opne CMD in the project directory
 * run this function
