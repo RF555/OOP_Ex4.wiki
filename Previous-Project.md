@@ -1,4 +1,4 @@
-## Previous project
+Previous project:
 All the function we used that related to the graph such as 
 * shortest path
 * initialize graph
